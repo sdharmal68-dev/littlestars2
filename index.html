@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Stars Development Centre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+            color: #334155;
+        }
+        .bg-stars {
+            background-image: linear-gradient(135deg, #A8C0FF 0%, #39437A 100%);
+        }
+        .bg-dark-blue {
+            background-color: #39437A;
+        }
+        .bg-teal-services {
+            background-color: #75D6C1;
+        }
+        .bg-orange-why {
+            background-color: #FDC783;
+        }
+        .nav-link:hover {
+            color: #fff;
+            transform: translateY(-2px);
+        }
+        .star-icon {
+            color: #FFD700;
+        }
+        .services-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .services-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Star SVG Logo -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="star-icon">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span class="text-2xl font-bold text-indigo-800">Little Stars</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#home" class="text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Home</a>
+                <a href="#about" class="text-gray-600 font-medium hover:text-indigo-600 transition duration-300">About Us</a>
+                <a href="#services" class="text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Services</a>
+                <a href="#testimonials" class="text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Testimonials</a>
+                <a href="#contact" class="text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600 rounded-md hover:bg-gray-100 transition duration-300">
+                <!-- Menu Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white px-6 py-4 space-y-2 border-t border-gray-200">
+            <a href="#home" class="block text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Home</a>
+            <a href="#about" class="block text-gray-600 font-medium hover:text-indigo-600 transition duration-300">About Us</a>
+            <a href="#services" class="block text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Services</a>
+            <a href="#testimonials" class="block text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Testimonials</a>
+            <a href="#contact" class="block text-gray-600 font-medium hover:text-indigo-600 transition duration-300">Contact</a>
+        </nav>
+    </header>
+
+    <main class="mt-20">
+
+        <!-- Hero Section -->
+        <section id="home" class="bg-stars text-white py-20 md:py-32 flex items-center justify-center min-h-[60vh] rounded-b-3xl shadow-xl overflow-hidden">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-wide mb-4">
+                    Empowering Every Child's Potential
+                </h1>
+                <p class="text-lg md:text-xl font-light max-w-2xl mx-auto mb-8 opacity-90">
+                    At Little Stars Development Centre, we provide a nurturing and supportive environment for children to overcome challenges and reach their full potential.
+                </p>
+                <a href="#contact" class="inline-block bg-white text-indigo-700 font-bold px-8 py-4 rounded-full shadow-lg hover:bg-indigo-50 transition duration-300 transform hover:scale-105">
+                    Contact Us Today
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 bg-dark-blue text-white">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.co/600x400/A8C0FF/ffffff?text=Caring+Professionals" alt="Team of caring professionals" class="w-full h-auto object-cover rounded-3xl shadow-xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold text-white mb-4">About Us</h2>
+                        <p class="text-lg text-gray-200 leading-relaxed mb-6">
+                            At Little Stars Development Centre, we believe every child is unique and deserves a nurturing space to grow, learn, and shine. Our team is dedicated to supporting children with developmental delays, behavioral challenges, and learning difficulties through structured therapy, compassion, and collaboration with families.
+                        </p>
+                        <p class="text-lg text-gray-200 leading-relaxed">
+                            Let your little star shine bright with us!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us? Section -->
+        <section id="why-choose-us" class="py-16 bg-orange-why">
+            <div class="container mx-auto px-6 md:px-12 text-center">
+                <h2 class="text-3xl font-bold text-indigo-800 mb-4">Why Choose Us?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 text-left mt-8 max-w-4xl mx-auto">
+                    <ul class="space-y-4 text-gray-600 text-lg">
+                        <li class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500 flex-shrink-0">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Multidisciplinary team of skilled, certified professionals</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500 flex-shrink-0">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Personalized therapy plans tailored to your child's unique needs</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500 flex-shrink-0">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Warm, safe, and inclusive environment for children</span>
+                        </li>
+                    </ul>
+                    <ul class="space-y-4 text-gray-600 text-lg">
+                        <li class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500 flex-shrink-0">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Regular parent updates, support, and goal tracking</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500 flex-shrink-0">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Convenient location & flexible appointment slots</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 bg-teal-services">
+            <div class="container mx-auto px-6 md:px-12 text-center">
+                <h2 class="text-3xl font-bold text-indigo-800 mb-4">Our Services</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
+                    We offer a wide range of specialized therapies designed to meet the unique needs of each child.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card: Behavior Therapy -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M12 2a8 8 0 0 0-8 8v11l-2 2h20l-2-2V10a8 8 0 0 0-8-8z"></path>
+                            <path d="M9.5 16.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3z"></path>
+                            <path d="M14.5 16.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3z"></path>
+                            <path d="M12 10.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3z"></path>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Behavior Therapy</h3>
+                        <p class="text-gray-600 text-center">
+                            A structured approach to help children develop positive social behaviors and emotional regulation.
+                        </p>
+                    </div>
+
+                    <!-- Service Card: Occupational Therapy -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M15.5 13.5a3.5 3.5 0 1 1-7 0a3.5 3.5 0 0 1 7 0z"></path>
+                            <path d="M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20z"></path>
+                            <path d="M12 2a10 10 0 0 0-5.7 18.3"></path>
+                            <path d="M12 22a10 10 0 0 0 5.7-18.3"></path>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Occupational Therapy</h3>
+                        <p class="text-gray-600 text-center">
+                            Developing fine motor skills and daily living skills to promote independence and confidence.
+                        </p>
+                    </div>
+
+                    <!-- Service Card: Speech Therapy -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M14 2a8 8 0 0 0-8 8v11l-2 2"></path>
+                            <path d="M14 2a8 8 0 0 1 8 8v11l-2 2"></path>
+                            <path d="M14 2c-.18 0-.36-.02-.54-.05A8.001 8.001 0 0 0 6 10v11l-2 2h20l-2-2V10c0-4.42-3.58-8-8-8z"></path>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Speech Therapy</h3>
+                        <p class="text-gray-600 text-center">
+                            Helping children with communication and language development in a playful and supportive way.
+                        </p>
+                    </div>
+
+                    <!-- Service Card: Physiotherapy -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"></path>
+                            <path d="M12 8v4l3 3"></path>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Physiotherapy</h3>
+                        <p class="text-gray-600 text-center">
+                            Building strength, improving mobility, and enhancing motor skills through fun and engaging activities.
+                        </p>
+                    </div>
+                    
+                    <!-- Service Card: Phonics & Early Literacy Programs -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V6.5A2.5 2.5 0 0 0 17.5 4H6.5A2.5 2.5 0 0 0 4 6.5V19.5z"></path>
+                            <path d="M8 8h8"></path>
+                            <path d="M8 12h8"></path>
+                            <path d="M8 16h8"></path>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Phonics & Early Literacy Programs</h3>
+                        <p class="text-gray-600 text-center">
+                            Foundational programs to help children with reading, writing, and language skills development.
+                        </p>
+                    </div>
+
+                    <!-- Service Card: Remedial Education -->
+                    <div class="services-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-500 mb-4">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-indigo-800 mb-2">Remedial Education</h3>
+                        <p class="text-gray-600 text-center">
+                            Day Care Services providing a therapeutic and engaging environment for learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-16 bg-white">
+            <div class="container mx-auto px-6 md:px-12 text-center">
+                <h2 class="text-3xl font-bold text-indigo-800 mb-4">What Our Families Say</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
+                    Hear from the parents and guardians whose children have thrived with our support.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-100">
+                        <p class="text-gray-700 italic mb-4">
+                            "The team at Little Stars has been a blessing. My son has made incredible progress with his speech, and he actually looks forward to his sessions. Thank you for everything!"
+                        </p>
+                        <p class="text-indigo-600 font-bold">- Sarah M., Parent</p>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-100">
+                        <p class="text-gray-700 italic mb-4">
+                            "We couldn't be happier with the occupational therapy our daughter received. The therapists are patient, kind, and truly understand how to motivate kids. Highly recommended!"
+                        </p>
+                        <p class="text-indigo-600 font-bold">- James T., Parent</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-indigo-700 text-white rounded-t-3xl shadow-inner">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2 text-center lg:text-left mb-8 lg:mb-0">
+                        <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+                        <p class="text-lg font-light leading-relaxed mb-6 opacity-90">
+                            We're here to answer your questions and help you begin your child's journey with us. Fill out the form or reach out directly.
+                        </p>
+                        <div class="space-y-4">
+                            <p class="flex items-center justify-center lg:justify-start space-x-3">
+                                <!-- Location Icon SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Kharadi, Pune</span>
+                            </p>
+                            <p class="flex items-center justify-center lg:justify-start space-x-3">
+                                <!-- Phone Icon SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-7.01-7.01 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span>7798697021</span>
+                            </p>
+                            <p class="flex items-center justify-center lg:justify-start space-x-3">
+                                <!-- Email Icon SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <span>gaurikand210@gmail.com</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:w-1/2 w-full">
+                        <form id="contact-form" class="bg-white p-8 rounded-3xl shadow-2xl">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="your@email.com" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Tell us how we can help..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                                Send Message
+                            </button>
+                            <div id="form-status" class="mt-4 text-center text-gray-700 hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Little Stars. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu after clicking a link
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Contact form submission
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            formStatus.classList.remove('hidden');
+            formStatus.classList.remove('text-red-500');
+            formStatus.classList.add('text-green-500');
+            formStatus.innerText = 'Thank you for your message! We will get back to you shortly.';
+            contactForm.reset();
+            // A real application would send this data to a server
+            console.log('Form Submitted!');
+        });
+    </script>
+
+</body>
+</html>
